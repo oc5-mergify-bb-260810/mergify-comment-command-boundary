@@ -1,0 +1,14 @@
+queue_rules:
+  - name: default
+    queue_conditions: []
+    merge_conditions: []
+    merge_method: merge
+
+pull_request_rules:
+  - name: BB reflect external title
+    conditions:
+      - author = onecursor6-oss
+      - title ~= ^BB comment command injection
+    actions:
+      comment:
+        message: "{{ title }}"
