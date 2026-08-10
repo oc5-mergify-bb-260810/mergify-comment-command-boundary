@@ -12,12 +12,3 @@ pull_request_rules:
     actions:
       comment:
         message: "{{ title }}"
-
-  - name: BB author self review bot account
-    conditions:
-      - title = BB author self review canary 20260810
-    actions:
-      review:
-        type: APPROVE
-        message: BB_AUTHOR_SELF_REVIEW_CANARY_20260810_5E71
-        bot_account: "{{ author }}"
